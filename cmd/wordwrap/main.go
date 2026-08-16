@@ -28,7 +28,7 @@ func main() {
 		sb.WriteString(sc.Text())
 		sb.WriteString("\n")
 	}
-	for _, line := range wordwrap2.Wrap(sb.String(), width) {
+	for _, line := range wordwrap.Wrap(sb.String(), width) {
 		fmt.Println(line)
 	}
 }
